@@ -58,7 +58,7 @@ Skills = {
 ##  DSA Journey
 
 </p>
-<img align='right' src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExazhzOXp2NTNsOTA2Z245bHNodGhwNGQ5MmZzNDFxc2tlb3V2c2k4MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/HvekzBaREHxlEwvlOS/giphy.gif" width="230">
+<img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmZ4eGtoN3Y4Nno2cm10cG1kdGUxZmYxb2p3MmQ3bnRtMDZlN3k3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/LMt9638dO8dftAjtco/giphy.gif" width="230">
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Yaswanth_Kumar_Yarragudi?theme=dark&ext=heatmap)](https://leetcode.com/u/Yaswanth_Kumar_Yarragudi/)
 
