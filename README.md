@@ -11,7 +11,7 @@
 Computer Science graduate (B.Tech, 2026) with strong foundations in data structures, algorithms, and object-oriented programming, supported by two Python backend internships. Experienced in REST API development, debugging, Agile collaboration, and Git, with hands-on exposure to AWS, Docker, and Kubernetes. Seeking an entry-level software engineer role to build scalable, high-quality software. 
   </samp>
 </p>
-<img align='right' src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWs3OGFuMG5zanB4YzJvY2RjOGx1YXhzNHNvejN2OXN2MjJsYnRwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kReKcfrs1YoTmt2AQt/giphy.gif" width="230">
+<img align='right' src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWNsaWp5NzZ0djhnZXdtOWR3dHMzb2t3ZmUzNnB5aGN5MXYxcW5yZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/qlOso7alCUTiAX7aG5/giphy.gif" width="230">
  
 ```python
 Skills = {
