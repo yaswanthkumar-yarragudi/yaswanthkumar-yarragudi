@@ -51,9 +51,13 @@ Skills = {
 
 **Technologies:** FastAPI • Python • MySQL • Linux • Shell Scripting • Git • Agile
 
-<div align="center">
+<!-- <div align="center">
 <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+</div> -->
+
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Yaswanth_Kumar_Yarragudi?theme=dark&ext=heatmap)](https://leetcode.com/u/Yaswanth_Kumar_Yarragudi/)
+
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
