@@ -65,13 +65,13 @@ Skills = {
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
-  <a href="mailto:your@email.com">
+  <a href="mailto:yaswanthkumar.yarragudi@email.com">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
   </a>
-  <a href="https://www.linkedin.com/in/your-linkedin/" target="_blank">
+  <a href="https://linkedin.com/in/yaswanth-kumar-yarragudi/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/your-instagram/" target="_blank">
+  <a href="https://www.instagram.com/yash_wanth__y/" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
   </a>
 </p>
