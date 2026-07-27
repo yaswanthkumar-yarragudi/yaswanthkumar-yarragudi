@@ -31,6 +31,8 @@ Skills = {
                                   Python: "Python Foundation Certification - Infosys Springboard"
                                 }
                       },
+ Hackathons: "15+"
+ Projects: "30+" 
  Challenge: "I am doing the #90DaysOfCode challenge focused on DevOps & Cloud"
 }
 ```
