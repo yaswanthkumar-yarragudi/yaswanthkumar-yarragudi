@@ -15,26 +15,27 @@ Computer Science graduate (B.Tech, 2026) with strong foundations in data structu
  
 ```python
 Skills = {
-  Code: [ Python, Java, SQL],
-  Backend Development: FastAPI, REST API Design, MySQL, HTML/CSS 
-  Cloud & DevOps : [ AWS (EC2, S3, Lambda, ECS, EKS, RDS, IAM, VPC, CloudFront, Route53), Docker, Kubernetes, Jenkins, Terraform],
-  Tools & Practices : [ Git, GitHub, Linux, Bash, Prometheus, Grafana, SonarQube, Trivy, Agile/Scrum, Debugging, Code Reviews ],
-  CS_fundamentals: [ DSA, OOP, SDLC, DB, Networks ],
-  Architecture: ["microservices", "event-driven", "design system pattern"],
-  Certifications: {
-                        Agentic AI: "Oracle Agentic AI Certified Foundations Associate",
-                        AI: ["Copado AI", "Claude 101"]
-                        Cloud: "AWS Cloud Practitioner Essentials",
-                        Java: "Oracle Java SE 17 Developer",
-                        Moocs:{
-                                  Linux_and_Git : "Linux & GIt Open Source Software Development Methods - Coursera",
-                                  Python: "Python Foundation Certification - Infosys Springboard"
-                                }
-                      },
- Hackathons: "15+"
- Projects: "30+" 
- Challenge: "I am doing the #90DaysOfCode challenge focused on DevOps & Cloud"
-}
+    Code: [ "Python", "Java", "SQL", "Bash"],
+    Backend Development: [ "FastAPI", "REST API Design", "MySQL", "HTML/CSS" ]
+    Cloud & DevOps : [ "AWS (EC2, S3, Lambda, ECS, EKS, RDS, IAM, VPC, CloudFront, Route53)", "Docker", "Kubernetes", "Jenkins", "Terraform"],
+    Tools & Practices : [ "Git & GitHub", "Linux", "Prometheus", "Grafana", "SonarQube", "Trivy", "Agile/Scrum", "Debugging", "Code Reviews" ],
+    CS_fundamentals: [ "DSA", "OOP", "SDLC", "Database", "Networks" ],
+    Architecture: ["microservices", "event-driven", "design system pattern"],
+    Certifications: {
+                Agentic_AI: "Oracle Agentic AI Certified Foundations Associate",
+                Ai: ["Copado AI", "Claude 101"]
+                Cloud: "AWS Cloud Practitioner Essentials",
+                Java: "Oracle Java SE 17 Developer",
+                Moocs:{
+                          Linux_and_Git : "Linux & GIt Open Source Software Development Methods - Coursera",
+                          Python: "Python Foundation Certification - Infosys Springboard"
+                        }
+              },
+   Hackathons: "17+"
+   Projects: "30+"
+   Intrests: [ "Travel-Photography", "Content_creation", "Cooking", "Gaming & Sports" ]
+   Challenge: "I am doing the #90DaysOfCode challenge focused on DevOps & Cloud"
+  }
 ```
 ##  Professional Experience
 
