@@ -21,10 +21,15 @@ Skills = {
   Tools & Practices : [ Git, GitHub, Linux, Bash, Prometheus, Grafana, SonarQube, Trivy, Agile/Scrum, Debugging, Code Reviews ],
   CS_fundamentals: [ DSA, OOP, SDLC, DB, Networks ],
   Architecture: ["microservices", "event-driven", "design system pattern"],
-  techCommunities: {
-                        coorganizer: "AfroPython",
-                        speaker: "Latinity",
-                        mentor: "EducaTRANSforma"
+  Certifications: {
+                        Agentic AI: "Oracle Agentic AI Certified Foundations Associate",
+                        AI: ["Copado AI", "Claude 101"]
+                        Cloud: "AWS Cloud Practitioner Essentials",
+                        Java: "Oracle Java SE 17 Developer",
+                        Moocs:{
+                                  Linux_and_Git : "Linux & GIt Open Source Software Development Methods - Coursera",
+                                  Python: "Python Foundation Certification - Infosys Springboard"
+                                }
                       },
  Challenge: "I am doing the #90DaysOfCode challenge focused on DevOps & Cloud"
 }
