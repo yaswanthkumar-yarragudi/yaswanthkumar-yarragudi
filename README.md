@@ -38,6 +38,7 @@ Skills = {
   }
 ```
 ##  Professional Experience
+<samp>
 
 ### ⭕ Web Developer Intern | Infosys Springboard
 **Feb 2026 – Apr 2026**
@@ -62,6 +63,7 @@ Skills = {
 <!-- <div align="center">
 <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div> -->
+</samp>
 
 ##  DSA Journey
 
