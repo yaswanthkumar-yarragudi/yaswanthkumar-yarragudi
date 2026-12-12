@@ -40,25 +40,18 @@ Skills = {
 ##  Professional Experience
 <samp>
 
+### ⭕ ASE | TCS
+**Sep 2026 – Present**
+
+
 ### ⭕ Web Developer Intern | Infosys Springboard
 **Feb 2026 – Apr 2026**
 
-- Developed a **FastAPI-based E-Commerce Price Comparison System** by applying Object-Oriented Programming (OOP) principles and Software Development Life Cycle (SDLC) practices.
-- Designed and implemented RESTful APIs with **FastAPI** and **MySQL** to support product search and comparison functionality.
-- Debugged and optimized backend services to improve application stability and performance.
-- Containerized the application using **Docker**, enabling consistent and efficient deployments across environments.
-
-**Technologies:** FastAPI • Python • MySQL • Docker • REST APIs • Git
 
 ### ⭕ Backend Developer Intern | Academor
 **Nov 2023 – Jan 2024**
 
-- Collaborated in a **4-member Agile team** to develop the backend for a **Climate Monitoring System**.
-- Built and maintained RESTful APIs using **FastAPI** and **MySQL** for data collection and processing.
-- Identified and resolved backend performance bottlenecks through API and database query optimization.
-- Automated routine database maintenance tasks using **Linux Shell Scripting**, improving operational efficiency.
 
-**Technologies:** FastAPI • Python • MySQL • Linux • Shell Scripting • Git • Agile
 
 <!-- <div align="center">
 <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
